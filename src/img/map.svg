@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1094 374" width="1094" height="374">
+  <g class="province region-west" name="Uvs" tabindex="0" role="button">
+    <rect x="130" y="10" width="114" height="84" rx="12" />
+    <text x="187" y="57" text-anchor="middle">Увс</text>
+  </g>
+  <g class="province region-north" name="Khuvsgul" tabindex="0" role="button">
+    <rect x="370" y="10" width="114" height="84" rx="12" />
+    <text x="427" y="57" text-anchor="middle">Хөвсгөл</text>
+  </g>
+  <g class="province region-north" name="Darkhan-Uul" tabindex="0" role="button">
+    <rect x="490" y="10" width="114" height="84" rx="12" />
+    <text x="547" y="57" text-anchor="middle">Дархан-Уул</text>
+  </g>
+  <g class="province region-north" name="Selenge" tabindex="0" role="button">
+    <rect x="610" y="10" width="114" height="84" rx="12" />
+    <text x="667" y="57" text-anchor="middle">Сэлэнгэ</text>
+  </g>
+  <g class="province region-east" name="Khentii" tabindex="0" role="button">
+    <rect x="850" y="10" width="114" height="84" rx="12" />
+    <text x="907" y="57" text-anchor="middle">Хэнтий</text>
+  </g>
+  <g class="province region-east" name="Dornod" tabindex="0" role="button">
+    <rect x="970" y="10" width="114" height="84" rx="12" />
+    <text x="1027" y="57" text-anchor="middle">Дорнод</text>
+  </g>
+  <g class="province region-west" name="Bayan-Ulgii" tabindex="0" role="button">
+    <rect x="10" y="100" width="114" height="84" rx="12" />
+    <text x="67" y="147" text-anchor="middle">Баян-Өлгий</text>
+  </g>
+  <g class="province region-west" name="Khovd" tabindex="0" role="button">
+    <rect x="130" y="100" width="114" height="84" rx="12" />
+    <text x="187" y="147" text-anchor="middle">Ховд</text>
+  </g>
+  <g class="province region-west" name="Zavkhan" tabindex="0" role="button">
+    <rect x="250" y="100" width="114" height="84" rx="12" />
+    <text x="307" y="147" text-anchor="middle">Завхан</text>
+  </g>
+  <g class="province region-khangai" name="Arkhangai" tabindex="0" role="button">
+    <rect x="370" y="100" width="114" height="84" rx="12" />
+    <text x="427" y="147" text-anchor="middle">Архангай</text>
+  </g>
+  <g class="province region-north" name="Bulgan" tabindex="0" role="button">
+    <rect x="490" y="100" width="114" height="84" rx="12" />
+    <text x="547" y="147" text-anchor="middle">Булган</text>
+  </g>
+  <g class="province region-north" name="Orkhon" tabindex="0" role="button">
+    <rect x="610" y="100" width="114" height="84" rx="12" />
+    <text x="667" y="147" text-anchor="middle">Орхон</text>
+  </g>
+  <g class="province region-central" name="Tuv" tabindex="0" role="button">
+    <rect x="730" y="100" width="114" height="84" rx="12" />
+    <text x="787" y="147" text-anchor="middle">Төв</text>
+  </g>
+  <g class="province region-central" name="Ulaanbaatar" tabindex="0" role="button">
+    <rect x="850" y="100" width="114" height="84" rx="12" />
+    <text x="907" y="147" text-anchor="middle">Улаанбаатар</text>
+  </g>
+  <g class="province region-east" name="Sukhbaatar" tabindex="0" role="button">
+    <rect x="970" y="100" width="114" height="84" rx="12" />
+    <text x="1027" y="147" text-anchor="middle">Сүхбаатар</text>
+  </g>
+  <g class="province region-west" name="Govi-Altai" tabindex="0" role="button">
+    <rect x="130" y="190" width="114" height="84" rx="12" />
+    <text x="187" y="237" text-anchor="middle">Говь-Алтай</text>
+  </g>
+  <g class="province region-khangai" name="Bayankhongor" tabindex="0" role="button">
+    <rect x="250" y="190" width="114" height="84" rx="12" />
+    <text x="307" y="237" text-anchor="middle">Баянхонгор</text>
+  </g>
+  <g class="province region-khangai" name="Uvurkhangai" tabindex="0" role="button">
+    <rect x="370" y="190" width="114" height="84" rx="12" />
+    <text x="427" y="237" text-anchor="middle">Өвөрхангай</text>
+  </g>
+  <g class="province region-gobi" name="Dundgovi" tabindex="0" role="button">
+    <rect x="490" y="190" width="114" height="84" rx="12" />
+    <text x="547" y="237" text-anchor="middle">Дундговь</text>
+  </g>
+  <g class="province region-gobi" name="Govisumber" tabindex="0" role="button">
+    <rect x="610" y="190" width="114" height="84" rx="12" />
+    <text x="667" y="237" text-anchor="middle">Говьсүмбэр</text>
+  </g>
+  <g class="province region-gobi" name="Umnugovi" tabindex="0" role="button">
+    <rect x="490" y="280" width="114" height="84" rx="12" />
+    <text x="547" y="327" text-anchor="middle">Өмнөговь</text>
+  </g>
+  <g class="province region-gobi" name="Dornogovi" tabindex="0" role="button">
+    <rect x="610" y="280" width="114" height="84" rx="12" />
+    <text x="667" y="327" text-anchor="middle">Дорноговь</text>
+  </g>
+</svg>

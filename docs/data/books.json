@@ -1,0 +1,17 @@
+[
+  {"id":"sheep-unit-guide","type":"pdf","icon":"📘","color":"#1f4e8c","file":"./pdf/sheep-unit-guide-mn.pdf",
+   "title":{"en":"Sheep-unit conversion guide (Mongolian)","mn":"Хонин толгойн шилжүүлгийн гарын авлага"},
+   "description":{"en":"How livestock is converted into sheep units, with the formula, a worked example and a winter hay estimate. Written in Mongolian.","mn":"Малыг хонин толгой болгон шилжүүлэх арга, томьёо, бодолтын жишээ, өвлийн өвсний хэрэгцээний тооцоо."}},
+  {"id":"user-manual","type":"pdf","icon":"📗","color":"#2f7d4f","file":"./pdf/user-manual.pdf",
+   "title":{"en":"User manual","mn":"Хэрэглэгчийн гарын авлага"},
+   "description":{"en":"Step-by-step instructions for the map, breed search, calculator and resources pages.","mn":"Газрын зураг, үүлдрийн хайлт, тооцоолуур, эх сурвалжийн хуудсыг ашиглах алхам алхмаар заавар."}},
+  {"id":"nso","type":"link","icon":"📊","color":"#8a5a14","url":"https://www.nso.mn",
+   "title":{"en":"National Statistics Office","mn":"Үндэсний статистикийн хороо"},
+   "description":{"en":"Official livestock census figures and agricultural statistics.","mn":"Малын тооллого, хөдөө аж ахуйн албан ёсны статистик."}},
+  {"id":"fao","type":"link","icon":"🌾","color":"#6b4c9a","url":"https://www.fao.org/mongolia",
+   "title":{"en":"FAO in Mongolia","mn":"ХХААБ (FAO) – Монгол"},
+   "description":{"en":"Information on agriculture, pasture and food security in Mongolia.","mn":"Монгол дахь хөдөө аж ахуй, бэлчээр, хүнсний аюулгүй байдлын мэдээлэл."}},
+  {"id":"mofa","type":"link","icon":"🏛️","color":"#a23b3b","url":"https://mofa.gov.mn",
+   "title":{"en":"Ministry of Food, Agriculture and Light Industry","mn":"Хүнс, хөдөө аж ахуй, хөнгөн үйлдвэрийн яам"},
+   "description":{"en":"Sector policy, legislation and announcements.","mn":"Салбарын бодлого, хууль тогтоомж, мэдээлэл."}}
+]

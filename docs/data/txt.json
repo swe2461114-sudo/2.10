@@ -1,0 +1,20 @@
+{
+  "en": {
+    "aboutTitle": "About this guide",
+    "paragraphs": [
+      "Herder's Guide is a learning project that brings together the five snouts of Mongolian livestock (camel, horse, cattle, sheep, goat) and related types such as the yak, khainag and domesticated reindeer.",
+      "Click a province tile on the map to see which breeds and types are generally associated with it, select them and open them directly in the breed database.",
+      "The database describes 11 breeds and types with general information, sheep-unit coefficients, usage and adaptation. The calculator converts a herd into sheep units and estimates winter hay needs.",
+      "The province–breed links are general associations prepared for learning. Verify them and all norms against official statistics before using them for planning."
+    ]
+  },
+  "mn": {
+    "aboutTitle": "Хөтчийн тухай",
+    "paragraphs": [
+      "Малчны хөтөч нь таван хошуу мал (тэмээ, адуу, үхэр, хонь, ямаа) болон сарлаг, хайнаг, цаа буу зэрэг холбоотой зүйлийн мэдээллийг нэг дор нэгтгэсэн сургалтын төсөл юм.",
+      "Газрын зураг дээрх аймгийн дөрвөлжин дээр дарж тухайн нутагт ерөнхийд нь холбогддог үүлдэр, зүйлийг харж, сонгоод шууд үүлдрийн сангаас хайна.",
+      "Сан нь 11 үүлдэр, зүйлийн ерөнхий мэдээлэл, хонин толгойн коэффициент, ашиглалт, дасан зохицлыг агуулна. Тооцоолуур нь сүргийг хонин толгой болгон шилжүүлж, өвлийн өвсний хэрэгцээг тооцно.",
+      "Аймаг ба үүлдрийн холбоос нь сурахад зориулсан ерөнхий холбоос юм. Төлөвлөлтөд ашиглахын өмнө албан ёсны статистик, нормативаар баталгаажуулна уу."
+    ]
+  }
+}

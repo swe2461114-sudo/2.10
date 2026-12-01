@@ -1,0 +1,27 @@
+[
+  {"id":"Uvs","row":0,"col":1,"region":"west","name":{"en":"Uvs","mn":"Увс"},"breeds":["SH-01","GT-01","HO-01"]},
+  {"id":"Khuvsgul","row":0,"col":3,"region":"north","name":{"en":"Khuvsgul","mn":"Хөвсгөл"},"breeds":["CT-02","CT-03","RE-01","HO-01","SH-01"]},
+  {"id":"Darkhan-Uul","row":0,"col":4,"region":"north","name":{"en":"Darkhan-Uul","mn":"Дархан-Уул"},"breeds":["CT-01","CT-04","CT-05"]},
+  {"id":"Selenge","row":0,"col":5,"region":"north","name":{"en":"Selenge","mn":"Сэлэнгэ"},"breeds":["CT-01","CT-04","CT-05","HO-01"]},
+  {"id":"Khentii","row":0,"col":7,"region":"east","name":{"en":"Khentii","mn":"Хэнтий"},"breeds":["HO-01","SH-01","CT-01"]},
+  {"id":"Dornod","row":0,"col":8,"region":"east","name":{"en":"Dornod","mn":"Дорнод"},"breeds":["HO-01","SH-01","CT-01"]},
+
+  {"id":"Bayan-Ulgii","row":1,"col":0,"region":"west","name":{"en":"Bayan-Ulgii","mn":"Баян-Өлгий"},"breeds":["SH-01","GT-01","CT-02","HO-01"]},
+  {"id":"Khovd","row":1,"col":1,"region":"west","name":{"en":"Khovd","mn":"Ховд"},"breeds":["SH-01","GT-01","CT-02"]},
+  {"id":"Zavkhan","row":1,"col":2,"region":"west","name":{"en":"Zavkhan","mn":"Завхан"},"breeds":["SH-01","GT-01","CT-02","HO-01"]},
+  {"id":"Arkhangai","row":1,"col":3,"region":"khangai","name":{"en":"Arkhangai","mn":"Архангай"},"breeds":["CT-02","CT-03","HO-01","SH-01","GT-01"]},
+  {"id":"Bulgan","row":1,"col":4,"region":"north","name":{"en":"Bulgan","mn":"Булган"},"breeds":["HO-01","CT-01","SH-01","GT-01"]},
+  {"id":"Orkhon","row":1,"col":5,"region":"north","name":{"en":"Orkhon","mn":"Орхон"},"breeds":["CT-01","HO-01"]},
+  {"id":"Tuv","row":1,"col":6,"region":"central","name":{"en":"Tuv","mn":"Төв"},"breeds":["HO-01","SH-01","CT-04","CT-05","CT-06"]},
+  {"id":"Ulaanbaatar","row":1,"col":7,"region":"central","name":{"en":"Ulaanbaatar","mn":"Улаанбаатар"},"breeds":["CT-04","CT-05"]},
+  {"id":"Sukhbaatar","row":1,"col":8,"region":"east","name":{"en":"Sukhbaatar","mn":"Сүхбаатар"},"breeds":["HO-01","SH-01","CT-01"]},
+
+  {"id":"Govi-Altai","row":2,"col":1,"region":"west","name":{"en":"Govi-Altai","mn":"Говь-Алтай"},"breeds":["CA-01","GT-01","SH-01"]},
+  {"id":"Bayankhongor","row":2,"col":2,"region":"khangai","name":{"en":"Bayankhongor","mn":"Баянхонгор"},"breeds":["CA-01","GT-01","HO-01","SH-01"]},
+  {"id":"Uvurkhangai","row":2,"col":3,"region":"khangai","name":{"en":"Uvurkhangai","mn":"Өвөрхангай"},"breeds":["HO-01","GT-01","SH-01","CT-02"]},
+  {"id":"Dundgovi","row":2,"col":4,"region":"gobi","name":{"en":"Dundgovi","mn":"Дундговь"},"breeds":["GT-01","SH-01","CA-01","HO-01"]},
+  {"id":"Govisumber","row":2,"col":5,"region":"gobi","name":{"en":"Govisumber","mn":"Говьсүмбэр"},"breeds":["SH-01","GT-01","HO-01"]},
+
+  {"id":"Umnugovi","row":3,"col":4,"region":"gobi","name":{"en":"Umnugovi","mn":"Өмнөговь"},"breeds":["CA-01","GT-01","SH-01"]},
+  {"id":"Dornogovi","row":3,"col":5,"region":"gobi","name":{"en":"Dornogovi","mn":"Дорноговь"},"breeds":["CA-01","GT-01","SH-01"]}
+]

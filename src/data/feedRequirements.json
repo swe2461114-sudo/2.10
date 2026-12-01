@@ -1,0 +1,5 @@
+[
+  {"id":"mild","scenario":{"en":"Mild winter","mn":"Дулаан өвөл"},"hayKgPerSheepUnitPerDay":1.0,"defaultDays":100},
+  {"id":"normal","scenario":{"en":"Normal winter","mn":"Энгийн өвөл"},"hayKgPerSheepUnitPerDay":1.5,"defaultDays":120},
+  {"id":"harsh","scenario":{"en":"Harsh winter (dzud)","mn":"Хатуу өвөл (зуд)"},"hayKgPerSheepUnitPerDay":2.0,"defaultDays":150}
+]
